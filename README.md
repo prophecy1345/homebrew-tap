@@ -1,6 +1,6 @@
 # prophecy1345/homebrew-tap
 
-Homebrew formulae for [termchat](https://github.com/prophecy1345/termchat), a private,
+Homebrew formulae for [termchat](https://github.com/prophecy1345/termchat.app), a private,
 text-only, end-to-end encrypted messenger for the terminal.
 
 ```sh
