@@ -5,24 +5,24 @@ class TermchatGui < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/prophecy1345/termchat.app/releases/download/v0.84.1/termchat-gui-v0.84.1-aarch64-apple-darwin.tar.gz"
-      sha256 "b81e083e8571f22b58edebe128753cb88eeded2d24dfd5086856e8776c138084"
+      url "https://github.com/prophecy1345/termchat.app/releases/download/v0.85.0/termchat-gui-v0.85.0-aarch64-apple-darwin.tar.gz"
+      sha256 "7a5a7bbc77fdda70e61aeea3c6ad43852651c958318aeed47307657fc863a0ab"
     end
     on_intel do
-      url "https://github.com/prophecy1345/termchat.app/releases/download/v0.84.1/termchat-gui-v0.84.1-x86_64-apple-darwin.tar.gz"
-      sha256 "57fe23e2252ba32d211c33048b7a30f17e8d3efebd256269b76e15793017a7bc"
+      url "https://github.com/prophecy1345/termchat.app/releases/download/v0.85.0/termchat-gui-v0.85.0-x86_64-apple-darwin.tar.gz"
+      sha256 "9b9162a85498ae001c874d27313223d4032037bafb2efd25f2e50a25e256571d"
     end
   end
 
   # glibc, not musl: the window needs the system's OpenGL and X11/Wayland.
   on_linux do
     on_arm do
-      url "https://github.com/prophecy1345/termchat.app/releases/download/v0.84.1/termchat-gui-v0.84.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "603a561ae43fab3eedcf8820e01037b31d1aa7faebdbf9afdfcd2263402289e6"
+      url "https://github.com/prophecy1345/termchat.app/releases/download/v0.85.0/termchat-gui-v0.85.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0610128719fe1702441312ab49754eeccbaf26fc7150489e2cd6737746937399"
     end
     on_intel do
-      url "https://github.com/prophecy1345/termchat.app/releases/download/v0.84.1/termchat-gui-v0.84.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0481f1f87fbcc37b72e19aa8de9b8a476d7771dd21614c348cbc00f27b392714"
+      url "https://github.com/prophecy1345/termchat.app/releases/download/v0.85.0/termchat-gui-v0.85.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2dedfa5fe0ba06745348fea55a258a82ee0b9881b6bc4ae95b68f21d3d8f296b"
     end
   end
 
