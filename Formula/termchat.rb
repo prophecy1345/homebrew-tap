@@ -5,23 +5,23 @@ class Termchat < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/prophecy1345/termchat.app/releases/download/v0.85.1/termchat-v0.85.1-aarch64-apple-darwin.tar.gz"
-      sha256 "ffe2fef2cfc7ed7aa548d12a2a7f773b166f2ebfdbf8ff39a34590ac9b49d47e"
+      url "https://github.com/prophecy1345/termchat.app/releases/download/v0.86.0/termchat-v0.86.0-aarch64-apple-darwin.tar.gz"
+      sha256 "dbe9f6fb87cf05fcb4f1bb7d15e9d2758d333da145adb9774368dd72441cfac7"
     end
     on_intel do
-      url "https://github.com/prophecy1345/termchat.app/releases/download/v0.85.1/termchat-v0.85.1-x86_64-apple-darwin.tar.gz"
-      sha256 "e78b1ec707f73846f93b5ff0f3da68f6c5fe050c2a9012b1bb48b34807a0edc7"
+      url "https://github.com/prophecy1345/termchat.app/releases/download/v0.86.0/termchat-v0.86.0-x86_64-apple-darwin.tar.gz"
+      sha256 "7904149356818dc61704e4398e07a066881b9512f8ba9bd8b5ca1a1141e28aaf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/prophecy1345/termchat.app/releases/download/v0.85.1/termchat-v0.85.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "f5f4b4b3524582b79fbba587fd30cb4cf1f39f85fdd50c8b4d951c9beb1c638f"
+      url "https://github.com/prophecy1345/termchat.app/releases/download/v0.86.0/termchat-v0.86.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "c8dcae5300f150e454ed5942b3eb30186d357b56bc0578e8fccfa5085f829cd3"
     end
     on_intel do
-      url "https://github.com/prophecy1345/termchat.app/releases/download/v0.85.1/termchat-v0.85.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "56c1f22b8cda4d379c057ead0ddc34f72cb61ee30459a774929161142dcf2d2a"
+      url "https://github.com/prophecy1345/termchat.app/releases/download/v0.86.0/termchat-v0.86.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f482db4f116396c1acd98fa679ee68b1a60254db35897705bba425d8714f1edb"
     end
   end
 
